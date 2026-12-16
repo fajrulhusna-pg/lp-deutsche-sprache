@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deutsche Sprache — Lembaga Bahasa Jerman Profesional di Kampung Inggris Pare</title>
+  <meta name="description" content="Belajar bahasa Jerman dari nol (A1) hingga mahir (B2) bersama Deutsche Sprache. Tersedia kelas offline di Kampung Inggris Pare dan online dari mana saja." />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0F172A',
+              primary: '#1E3A8A',
+              accent: '#D97706',
+              gold: '#F59E0B',
+              red: '#DC2626',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2474200866313167');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2474200866313167&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- Top German Accent Bar -->
+  <div class="h-1.5 w-full bg-gradient-to-r from-slate-950 via-red-600 to-amber-500"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-slate-900 flex flex-col overflow-hidden shadow-sm border border-slate-700">
+          <span class="h-1/3 w-full bg-slate-950"></span>
+          <span class="h-1/3 w-full bg-red-600"></span>
+          <span class="h-1/3 w-full bg-amber-400"></span>
+        </div>
+        <div>
+          <span class="font-extrabold text-slate-900 tracking-tight text-base sm:text-lg block leading-none">DEUTSCHE SPRACHE</span>
+          <span class="text-[11px] font-medium text-slate-500">Kampung Inggris Pare</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#keunggulan" class="hover:text-slate-900 transition">Keunggulan</a>
+        <a href="#roadmap" class="hover:text-slate-900 transition">Level A1–B2</a>
+        <a href="#program" class="hover:text-slate-900 transition">Program</a>
+        <a href="#harga" class="hover:text-slate-900 transition">Biaya</a>
+        <a href="#faq" class="hover:text-slate-900 transition">FAQ</a>
+      </nav>
+
+      <button
+        onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin konsultasi program belajar bahasa Jerman.', 'Navbar CTA')"
+        class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition cursor-pointer">
+        Konsultasi Gratis
+      </button>
+    </div>
+  </header>
+
+  <!-- SECTION 1 — HERO / ABOVE THE FOLD -->
+  <section class="relative overflow-hidden bg-slate-900 text-white py-16 sm:py-24">
+    <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:20px_20px]"></div>
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-amber-300 text-xs sm:text-sm font-semibold mb-6">
+        <span>🇩🇪</span>
+        <span>Lembaga Bahasa Jerman Profesional di Kampung Inggris Pare</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+        Punya Impian ke Jerman? Mulai Persiapkan dari Sekarang dengan <span class="text-amber-400">Menguasai Bahasa Jerman!</span>
+      </h1>
+
+      <p class="text-slate-300 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed mb-4">
+        Belajar bahasa Jerman dari nol hingga mahir bersama <strong class="text-white">Deutsche Sprache</strong>. Dengan pengajar profesional, kurikulum yang disesuaikan dengan standar <strong class="text-white">Goethe-Institut</strong>, serta pendampingan program ke Jerman.
+      </p>
+      <p class="text-amber-200/90 text-sm sm:text-base font-medium mb-8">
+        Tersedia kelas offline di Kampung Inggris Pare maupun online dari mana saja.
+      </p>
+
+      <!-- Checklist Badges -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto text-left mb-10">
+        <div class="flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-3 rounded-xl">
+          <span class="text-emerald-400 font-bold text-lg">✓</span>
+          <span class="text-sm sm:text-base font-medium text-slate-100">Bisa mulai dari nol (A1)</span>
+        </div>
+        <div class="flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-3 rounded-xl">
+          <span class="text-emerald-400 font-bold text-lg">✓</span>
+          <span class="text-sm sm:text-base font-medium text-slate-100">Pilihan kelas offline dan online</span>
+        </div>
+        <div class="flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-3 rounded-xl">
+          <span class="text-emerald-400 font-bold text-lg">✓</span>
+          <span class="text-sm sm:text-base font-medium text-slate-100">Program belajar A1–B2</span>
+        </div>
+        <div class="flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-3 rounded-xl">
+          <span class="text-emerald-400 font-bold text-lg">✓</span>
+          <span class="text-sm sm:text-base font-medium text-slate-100">Konsultasi rencana studi dan program ke Jerman</span>
+        </div>
+      </div>
+
+      <!-- Hero CTA -->
+      <div class="flex flex-col items-center">
+        <button
+          onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin konsultasi program belajar bahasa Jerman yang sesuai dengan kebutuhan saya.', 'Hero CTA')"
+          class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold text-sm sm:text-base px-8 py-4 rounded-2xl shadow-lg shadow-emerald-500/25 transition transform hover:-translate-y-0.5 cursor-pointer">
+          KONSULTASI PROGRAM GRATIS SEKARANG
+        </button>
+        <p class="text-slate-400 text-xs sm:text-sm mt-3">
+          Cari tahu program yang paling sesuai dengan tujuan dan kebutuhan belajarmu.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 — PROBLEM / AGITATION -->
+  <section class="py-16 sm:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-red-600">Tantangan Persiapan ke Jerman</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Punya Rencana ke Jerman, Tapi Masih Bingung Harus Mulai dari Mana?
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          Jerman menawarkan berbagai kesempatan menarik untuk melanjutkan pendidikan, mengikuti <strong>Ausbildung</strong>, program <strong>Au Pair</strong>, maupun mengembangkan karier. Namun, ada satu kemampuan penting yang perlu kamu persiapkan: <strong>Bahasa Jerman</strong>.
+        </p>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <p class="font-bold text-slate-900 mb-4">Mungkin kamu sedang mengalami beberapa hal berikut:</p>
+        <ul class="space-y-3.5 text-slate-700">
+          <li class="flex items-start gap-3">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">!</span>
+            <span>Ingin ke Jerman, tetapi belum bisa berbahasa Jerman sama sekali.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">!</span>
+            <span>Sudah mulai belajar sendiri, tetapi kesulitan memahami tata bahasa dan percakapan.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">!</span>
+            <span>Bingung harus mengambil level A1, A2, B1, atau B2.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">!</span>
+            <span>Ingin mengikuti ujian Goethe-Zertifikat, tetapi belum tahu cara mempersiapkannya.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-xs font-bold shrink-0">!</span>
+            <span>Membutuhkan tempat belajar dengan jadwal dan metode yang lebih terarah.</span>
+          </li>
+        </ul>
+
+        <div class="mt-6 pt-6 border-t border-slate-200 text-center sm:text-left">
+          <p class="text-slate-800 font-semibold">
+            Jangan biarkan kebingungan tersebut menghambat langkahmu. <span class="text-blue-800 font-bold">Mulailah dengan proses belajar yang tepat bersama Deutsche Sprache.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 — SOLUTION / INTRODUCING DS -->
+  <section id="keunggulan" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Solusi Terarah</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Belajar Bahasa Jerman Lebih Terarah Bersama Deutsche Sprache
+        </h2>
+        <p class="text-slate-600 text-base leading-relaxed mb-3">
+          Deutsche Sprache merupakan lembaga pembelajaran bahasa Jerman di Kampung Inggris Pare yang membantu peserta mengembangkan kemampuan bahasa Jerman dari tingkat pemula hingga mahir.
+        </p>
+        <p class="text-slate-600 text-base leading-relaxed">
+          Kami menghadirkan pembelajaran yang terstruktur, mulai dari kemampuan <strong>menyimak, berbicara, membaca, hingga menulis</strong>. Bukan sekadar menghafal kosakata, kamu juga akan belajar bagaimana menggunakan bahasa Jerman dalam kehidupan sehari-hari maupun kebutuhan akademik.
+        </p>
+      </div>
+
+      <h3 class="text-center text-lg sm:text-xl font-bold text-slate-900 mb-8">
+        Apa yang membuat Deutsche Sprache berbeda?
+      </h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 font-extrabold flex items-center justify-center mb-4">1</div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Pengajar Profesional</h4>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Belajar bersama pengajar bersertifikat dan berpengalaman mengajar di Jerman maupun Indonesia.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 font-extrabold flex items-center justify-center mb-4">2</div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Kurikulum Berstandar Goethe-Institut</h4>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Materi pembelajaran disesuaikan dengan standar Goethe-Institut untuk membantu mempersiapkan kemampuan bahasa Jerman dan ujian Goethe-Zertifikat.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 font-extrabold flex items-center justify-center mb-4">3</div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Konsultasi Program ke Jerman</h4>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Dapatkan bimbingan terkait persiapan Goethe, TestDaF, APS, pengurusan visa, hingga informasi aplikasi universitas di Jerman.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 font-extrabold flex items-center justify-center mb-4">4</div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Pilihan Kelas Fleksibel</h4>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Tentukan cara belajar yang paling sesuai. Tersedia kelas reguler, privat, online, offline, hingga program liburan intensif.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button
+          onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin konsultasi gratis mengenai kelas dan program ke Jerman.', 'Keunggulan CTA')"
+          class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow transition cursor-pointer">
+          KONSULTASI GRATIS DENGAN ADMIN
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 — LEARNING ROADMAP -->
+  <section id="roadmap" class="py-16 sm:py-20 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Tahapan Pembelajaran</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Mulai dari Nol, Tingkatkan Kemampuan hingga B2!
+        </h2>
+        <p class="text-slate-600 text-base">
+          Tidak perlu khawatir meskipun belum pernah belajar bahasa Jerman sebelumnya. Kamu bisa memulai dari level A1 dan mengembangkan kemampuan secara bertahap.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+        <!-- A1 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-extrabold mb-3">A1 — Pemula</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Mulai Mengenal Bahasa Jerman</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Belajar alfabet, angka, kosakata dasar, salam, memperkenalkan diri, serta membuat kalimat sederhana.
+            </p>
+          </div>
+          <p class="text-xs font-semibold text-blue-800 bg-blue-50 px-3 py-2 rounded-lg">
+            Cocok untuk kamu yang belum pernah belajar bahasa Jerman.
+          </p>
+        </div>
+
+        <!-- A2 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-blue-800 text-white text-xs font-extrabold mb-3">A2 — Dasar</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Mulai Berkomunikasi Sehari-hari</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Belajar melakukan percakapan sederhana, berbelanja, bertanya arah, menceritakan rutinitas, dan memahami situasi sehari-hari.
+            </p>
+          </div>
+        </div>
+
+        <!-- B1 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-red-600 text-white text-xs font-extrabold mb-3">B1 — Menengah</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Lebih Percaya Diri Menggunakan Bahasa Jerman</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Mengembangkan kemampuan memahami teks, menceritakan pengalaman, menyampaikan pendapat, dan menulis pesan maupun surat formal.
+            </p>
+          </div>
+          <p class="text-xs font-semibold text-red-800 bg-red-50 px-3 py-2 rounded-lg">
+            Relevan untuk berbagai kebutuhan program ke Jerman, bergantung pada persyaratan masing-masing program.
+          </p>
+        </div>
+
+        <!-- B2 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-amber-500 text-slate-950 text-xs font-extrabold mb-3">B2 — Mahir</span>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Mengembangkan Kemampuan Akademik</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Belajar memahami teks yang lebih kompleks, berdiskusi, menyampaikan argumentasi, serta berkomunikasi lebih spontan dan terstruktur.
+            </p>
+          </div>
+          <p class="text-xs font-semibold text-amber-900 bg-amber-100/70 px-3 py-2 rounded-lg">
+            Persiapkan kemampuan bahasa untuk kebutuhan akademik dan studi di Jerman.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button
+          onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin mulai belajar bahasa Jerman dan menanyakan jadwal kelas terdekat.', 'Roadmap CTA')"
+          class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow transition cursor-pointer">
+          MULAI BELAJAR BAHASA JERMAN SEKARANG
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 — PROGRAM BELAJAR -->
+  <section id="program" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Pilihan Program</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Temukan Program Belajar yang Paling Sesuai dengan Kebutuhanmu
+        </h2>
+        <p class="text-slate-600 text-base">
+          Setiap orang memiliki tujuan, kemampuan, dan waktu belajar yang berbeda. Karena itu, Deutsche Sprache menyediakan beberapa pilihan program yang bisa kamu sesuaikan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+        <!-- Program 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-blue-700 uppercase">Program 1 — Kelas Reguler</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-1 mb-2">Belajar Terstruktur Bersama Teman Sekelas</h3>
+            <p class="text-sm text-slate-600 mb-4">Cocok untuk kamu yang ingin belajar secara intensif dengan jadwal dan sistem pembelajaran terstruktur.</p>
+            <p class="text-xs font-bold text-slate-800 uppercase mb-2">Tersedia:</p>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li>• Reguler Offline di Kampung Inggris Pare.</li>
+              <li>• Reguler Online dari mana saja.</li>
+              <li>• Modul pembelajaran khusus.</li>
+              <li>• Konsultasi program ke Jerman.</li>
+              <li>• Sertifikat lembaga.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Program 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-blue-700 uppercase">Program 2 — Kelas Privat</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-1 mb-2">Belajar Lebih Personal dengan Pengajar</h3>
+            <p class="text-sm text-slate-600 mb-4">Cocok untuk kamu yang menginginkan proses belajar lebih personal dengan materi dan jadwal yang disesuaikan kebutuhan.</p>
+            <p class="text-xs font-bold text-slate-800 uppercase mb-2">Keunggulan:</p>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li>• Pembelajaran one-on-one.</li>
+              <li>• Materi disesuaikan dengan target belajar.</li>
+              <li>• Jadwal lebih fleksibel.</li>
+              <li>• Pengajar profesional.</li>
+              <li>• Akses rekaman pembelajaran untuk kelas privat online.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Program 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-amber-600 uppercase">Program 3 — Program Liburan</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-1 mb-2">Manfaatkan Waktu Liburan untuk Belajar Bahasa Jerman!</h3>
+            <p class="text-sm text-slate-600 mb-4">Ingin mencoba pengalaman belajar bahasa Jerman secara langsung di Kampung Inggris Pare? Dirancang untuk mengenal bahasa Jerman dari dasar melalui belajar yang intensif & menyenangkan.</p>
+            <p class="text-xs font-bold text-slate-800 uppercase mb-2">Fasilitas:</p>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li>• Program intensif selama 2 minggu.</li>
+              <li>• Materi pengenalan A1.1.</li>
+              <li>• Metode pembelajaran melalui permainan.</li>
+              <li>• Camp atau asrama termasuk paket.</li>
+              <li>• Ujian Großtest A1.1 & Sertifikat lembaga.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Program 4 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-red-600 uppercase">Program 4 — Persiapan Ujian Goethe</span>
+            <h3 class="text-xl font-extrabold text-slate-900 mt-1 mb-2">Lebih Terarah dalam Mempersiapkan Ujian Bahasa Jerman</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Program khusus untuk kamu yang ingin mempersiapkan diri menghadapi ujian bahasa Jerman. Tersedia kelas intensif dan non-intensif dengan pembelajaran yang difokuskan pada persiapan ujian.
+            </p>
+          </div>
+        </div>
+
+        <!-- Program 5 -->
+        <div class="bg-slate-900 text-white rounded-2xl border border-slate-800 p-6 shadow-md md:col-span-2 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-amber-400 uppercase">Program 5 — DS Mastery Program</span>
+            <h3 class="text-xl font-extrabold text-white mt-1 mb-2">Persiapkan Ujian Internasional dengan Pendampingan Lebih Intensif</h3>
+            <p class="text-sm text-slate-300 mb-4">Program pembelajaran selama 3 bulan (tersedia pilihan online dan offline) yang dilengkapi dengan:</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-100">
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span> Simulasi ujian internasional.</li>
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span> Academic Review sebelum ujian.</li>
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span> Program remedial intensif selama 1 bulan jika belum lulus ujian internasional sesuai ketentuan program.</li>
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span> Maksimal 3 kali remedial.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button
+          onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin menanyakan program belajar bahasa Jerman yang paling cocok untuk target saya.', 'Program CTA')"
+          class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow transition cursor-pointer">
+          TANYAKAN PROGRAM YANG COCOK UNTUKMU
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 — TESTIMONIAL / SOCIAL PROOF -->
+  <section class="py-16 sm:py-20 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Kisah Alumni</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Mereka Sudah Memulai Langkahnya Bersama Deutsche Sprache. Sekarang Giliranmu!
+        </h2>
+        <p class="text-slate-600 text-base">
+          Belajar bahasa Jerman bukan hanya tentang menguasai kosakata dan tata bahasa. Ini juga tentang mempersiapkan diri untuk meraih kesempatan yang lebih luas. Berikut beberapa pengalaman peserta dan alumni Deutsche Sprache.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <!-- Testimoni 1 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center">SP</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-base">Septinius Putra Simbolon</h3>
+                <p class="text-xs font-semibold text-blue-700">Alumni Reguler Offline A1–B1</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              “Berhasil menyelesaikan materi A1–B1 dalam 3 bulan dan melanjutkan proses keberangkatan ke Jerman untuk Ausbildung.”
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimoni 2 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center">KN</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-base">Kerin Noveli Nurmansyah</h3>
+                <p class="text-xs font-semibold text-blue-700">Alumni DS — Kandidat Au Pair ke Jerman</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              “Berhasil menyelesaikan pembelajaran A1–B1 dalam 3 bulan dan mempersiapkan keberangkatan sebagai Au Pair.”
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimoni 3 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center">MI</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-base">Moch. Irshad El Amorist</h3>
+                <p class="text-xs font-semibold text-blue-700">Penerima Beasiswa DS & Siswa Reguler Offline A1–B1</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              “Merasakan pengalaman belajar yang profesional, menyenangkan, dan terstruktur dari satu level ke level berikutnya.”
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center font-bold text-slate-800 text-base">
+        Kamu juga bisa memulai perjalananmu sendiri bersama Deutsche Sprache!
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 7 — PRICE / PAKET HARGA -->
+  <section id="harga" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Investasi Belajar</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Pilih Paket Belajar Sesuai Kebutuhan dan Budget-mu
+        </h2>
+        <p class="text-slate-600 text-base">
+          Tersedia berbagai pilihan program dengan fasilitas dan sistem pembelajaran yang berbeda. Mulai dari kelas satuan hingga program komprehensif.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+        <!-- Kelas Reguler -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">KELAS REGULER</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between items-center"><span class="text-slate-600">Reguler Offline</span><span class="font-extrabold text-slate-900">Rp9.000.000</span></li>
+            <li class="flex justify-between items-center"><span class="text-slate-600">Reguler Online</span><span class="font-extrabold text-slate-900">Rp6.000.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Kelas Privat Komprehensif -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">KELAS PRIVAT KOMPREHENSIF</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between items-center"><span class="text-slate-600">Privat Offline</span><span class="font-extrabold text-slate-900">Rp15.000.000</span></li>
+            <li class="flex justify-between items-center"><span class="text-slate-600">Privat Online</span><span class="font-extrabold text-slate-900">Rp9.000.000</span></li>
+          </ul>
+        </div>
+
+        <!-- DS Mastery Program -->
+        <div class="bg-slate-900 text-white rounded-2xl border border-slate-800 p-6 shadow-sm">
+          <h3 class="font-extrabold text-amber-400 text-lg border-b border-slate-800 pb-3 mb-4">DS MASTERY PROGRAM</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between items-center"><span class="text-slate-300">Offline</span><span class="font-extrabold text-white">Rp12.000.000</span></li>
+            <li class="flex justify-between items-center"><span class="text-slate-300">Online</span><span class="font-extrabold text-white">Rp9.000.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Program Liburan -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">PROGRAM LIBURAN</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between items-center"><span class="text-slate-600">Liburan Offline</span><span class="font-extrabold text-slate-900">Rp2.500.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Persiapan Ujian Goethe -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">PERSIAPAN UJIAN GOETHE</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between items-center"><span class="text-slate-600">Intensif</span><span class="font-extrabold text-slate-900">Rp3.500.000</span></li>
+            <li class="flex justify-between items-center"><span class="text-slate-600">Non-intensif</span><span class="font-extrabold text-slate-900">Rp2.800.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Kelas Satuan Offline -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">KELAS SATUAN OFFLINE</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex justify-between"><span class="text-slate-600">Level A1</span><span class="font-bold text-slate-900">Rp3.500.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level A2</span><span class="font-bold text-slate-900">Rp4.000.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level B1</span><span class="font-bold text-slate-900">Rp4.500.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level B2</span><span class="font-bold text-slate-900">Rp5.000.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Kelas Satuan Online -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">KELAS SATUAN ONLINE</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex justify-between"><span class="text-slate-600">Level A1</span><span class="font-bold text-slate-900">Rp2.700.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level A2</span><span class="font-bold text-slate-900">Rp3.200.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level B1</span><span class="font-bold text-slate-900">Rp3.700.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level B2</span><span class="font-bold text-slate-900">Rp4.200.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Kelas Privat Satuan Offline -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">KELAS PRIVAT SATUAN OFFLINE</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex justify-between"><span class="text-slate-600">Level A1</span><span class="font-bold text-slate-900">Rp5.500.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level A2</span><span class="font-bold text-slate-900">Rp6.000.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level B1</span><span class="font-bold text-slate-900">Rp6.500.000</span></li>
+          </ul>
+        </div>
+
+        <!-- Kelas Privat Satuan Online -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-3 mb-4">KELAS PRIVAT SATUAN ONLINE</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex justify-between"><span class="text-slate-600">Level A1</span><span class="font-bold text-slate-900">Rp3.500.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level A2</span><span class="font-bold text-slate-900">Rp4.000.000</span></li>
+            <li class="flex justify-between"><span class="text-slate-600">Level B1</span><span class="font-bold text-slate-900">Rp4.500.000</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-xs text-slate-500 mb-4">
+          Harga dan ketersediaan kelas mengikuti ketentuan serta jadwal program yang berlaku.
+        </p>
+        <p class="text-slate-800 font-semibold mb-5">
+          Masih bingung menentukan paket yang sesuai? Konsultasikan tujuan belajar dan budget-mu bersama admin kami secara gratis.
+        </p>
+        <button
+          onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin konsultasi paket harga belajar bahasa Jerman yang sesuai dengan budget dan tujuan saya.', 'Pricing CTA')"
+          class="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm sm:text-base px-8 py-4 rounded-xl shadow-md transition cursor-pointer">
+          KONSULTASI PAKET BELAJAR VIA WHATSAPP
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 — FAQ -->
+  <section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700">FAQ</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+          Pertanyaan yang Sering Ditanyakan
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5" open>
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>1. Apakah saya bisa belajar bahasa Jerman meskipun benar-benar pemula?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Tentu! Kamu bisa memulai dari level A1 yang dirancang untuk peserta yang belum pernah belajar bahasa Jerman sebelumnya.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>2. Berapa lama waktu yang dibutuhkan untuk belajar A1 sampai B1?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Program intensif A1 hingga B1 di Deutsche Sprache membutuhkan waktu sekitar 3 bulan. Durasi dapat bergantung pada jadwal dan proses pembelajaran peserta.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>3. Apakah tersedia kelas online?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Ya. Deutsche Sprache menyediakan kelas reguler dan privat online melalui Zoom atau Google Meet. Kamu bisa mengikuti pembelajaran dari mana saja.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>4. Apakah tersedia kelas offline?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Tersedia! Kamu bisa belajar secara langsung di Kampung Inggris Pare, Kediri, Jawa Timur.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>5. Apakah saya mendapatkan sertifikat setelah menyelesaikan program?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Ya. Peserta yang menyelesaikan program akan mendapatkan sertifikat lembaga sesuai ketentuan paket. Untuk sertifikat Goethe-Zertifikat resmi, peserta perlu mengikuti ujian resmi Goethe secara terpisah.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>6. Apakah Deutsche Sprache membantu persiapan studi ke Jerman?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Ya. Tersedia konsultasi terkait persiapan Goethe, TestDaF, APS, aplikasi universitas, dan pengurusan visa.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer">
+            <span>7. Bagaimana cara mendaftar?</span>
+            <span class="text-slate-500 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Kamu cukup menghubungi admin Deutsche Sprache melalui WhatsApp. Tim kami akan membantu memberikan informasi program, pilihan paket, dan proses pendaftaran.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9 — FINAL CTA -->
+  <section class="py-16 sm:py-24 bg-slate-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-5">
+        Langkah Besarmu ke Jerman Bisa Dimulai dari Satu Keputusan Hari Ini!
+      </h2>
+      <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-4">
+        Jangan hanya menyimpan impian untuk studi, Ausbildung, Au Pair, atau mengembangkan karier di Jerman. Persiapkan kemampuan bahasa Jermanmu bersama Deutsche Sprache melalui program pembelajaran yang terarah dan didampingi pengajar profesional.
+      </p>
+      <p class="text-amber-300 font-semibold text-sm sm:text-base mb-8">
+        Mulai dari level A1 hingga B2. Pilih kelas offline maupun online sesuai kebutuhanmu. Konsultasikan rencana belajarmu sekarang. Gratis tanpa kewajiban mendaftar!
+      </p>
+
+      <button
+        onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya ingin konsultasi gratis rencana belajar bahasa Jerman untuk ke Jerman.', 'Final CTA')"
+        class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold text-sm sm:text-base px-8 py-4 rounded-2xl shadow-lg shadow-emerald-500/25 transition transform hover:-translate-y-0.5 cursor-pointer">
+        KONSULTASI GRATIS VIA WHATSAPP
+      </button>
+
+      <div class="mt-12 pt-8 border-t border-slate-800 text-slate-400 text-xs sm:text-sm space-y-2">
+        <p class="font-bold text-white text-base">Deutsche Sprache — Teman Perjalananmu Menguasai Bahasa Jerman.</p>
+        <p>Lokasi: Jl. Flamboyan No.127B, Mulyoasri, Tulungrejo, Pare, Kabupaten Kediri, Jawa Timur.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Button -->
+  <button
+    onclick="openWhatsApp('Halo Admin Deutsche Sprache, saya melihat info dari website dan ingin konsultasi program belajar bahasa Jerman.', 'Floating WA Button')"
+    aria-label="Chat WhatsApp"
+    class="fixed bottom-5 right-5 z-50 flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-4 py-3.5 rounded-full shadow-xl transition transform hover:scale-105 cursor-pointer">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline">Chat Admin</span>
+  </button>
+
+  <!-- Tracking & Redirect Script -->
+  <script>
+    function generateEventId() {
+      return 'ds_' + Date.now() + '_' + Math.random().toString(36).substring(2, 10);
+    }
+
+    function openWhatsApp(message, buttonLocation) {
+      const phone = '6285692935075';
+      const eventId = generateEventId();
+
+      // Fire Meta Pixel Lead & Contact Events with unique eventID (siap deduplikasi CAPI)
+      if (typeof fbq === 'function') {
+        fbq('track', 'Lead', {
+          content_name: 'Konsultasi Bahasa Jerman',
+          content_category: buttonLocation
+        }, { eventID: eventId });
+
+        fbq('track', 'Contact', {
+          content_name: buttonLocation
+        }, { eventID: eventId + '_contact' });
+      }
+
+      const encodedText = encodeURIComponent(message);
+      const waUrl = `https://wa.me/${phone}?text=${encodedText}`;
+
+      // Beri jeda 250ms agar sinyal Pixel terkirim sempurna sebelum pindah ke WhatsApp
+      setTimeout(function() {
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      }, 250);
+    }
+  </script>
+
+</body>
+</html>
