@@ -663,15 +663,55 @@
     </svg>
     <span class="hidden sm:inline">Konsultasi Gratis</span>
   </button>
-  <!-- Scripts: Smooth Scroll to Final CTA + Link Rotator on Final CTA + Meta Pixel -->
+  <!-- Scripts: Smooth Scroll + Source Detection (Meta/TikTok/Google/Organik) + Link Rotator + Meta Pixel -->
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
     // 3 nomor WhatsApp rotator (bergiliran urut)
     const waRotatorTargets = [
       { phone: '6281249788664', adminName: 'Frau Qoir' },
       { phone: '6285113700855', adminName: 'Her Bagus' },
       { phone: '6285943010763', adminName: 'Her Hamdan' }
     ];
+
+    // Deteksi otomatis sumber iklan: Meta Ads, TikTok Ads, Google Ads, atau Organik
+    function getLeadSource() {
+      const storageKey = 'ds_lead_source';
+      const params = new URLSearchParams(window.location.search);
+      const rawSrc = (params.get('src') || params.get('utm_source') || '').toLowerCase().trim();
+
+      const hasFbclid = params.has('fbclid');
+      const hasTtclid = params.has('ttclid');
+      const hasGclid = params.has('gclid');
+
+      let detected = null;
+
+      if (['meta', 'fb', 'facebook', 'ig', 'instagram'].includes(rawSrc) || hasFbclid) {
+        detected = { label: 'Meta Ads', code: 'META' };
+      } else if (['tiktok', 'tt', 'tiktokads'].includes(rawSrc) || hasTtclid) {
+        detected = { label: 'TikTok Ads', code: 'TT' };
+      } else if (['google', 'gads', 'googleads', 'adwords', 'yt', 'youtube'].includes(rawSrc) || hasGclid) {
+        detected = { label: 'Google Ads', code: 'GADS' };
+      } else if (rawSrc) {
+        detected = { label: rawSrc.toUpperCase(), code: rawSrc.toUpperCase() };
+      }
+
+      if (detected) {
+        sessionStorage.setItem(storageKey, JSON.stringify(detected));
+        return detected;
+      }
+
+      try {
+        const saved = JSON.parse(sessionStorage.getItem(storageKey));
+        if (saved && saved.code) return saved;
+      } catch (e) {}
+
+      return { label: 'Organik / WA', code: 'ORG' };
+    }
+
+    // Inisialisasi sumber begitu halaman dibuka
+    const currentSource = getLeadSource();
+
     function scrollToFinalCta(sourceLabel) {
       const targetEl = document.getElementById('cta-terakhir');
       if (targetEl) {
@@ -679,10 +719,12 @@
       }
       if (typeof fbq === 'function') {
         fbq('trackCustom', 'ScrollToFinalCTA', {
-          content_name: sourceLabel || 'Section CTA'
+          content_name: sourceLabel || 'Section CTA',
+          lead_source: currentSource.label
         });
       }
     }
+
     function getNextRotatorTarget() {
       const storageKey = 'ds_wa_rotator_index';
       const rawIndex = parseInt(localStorage.getItem(storageKey) || '0', 10);
@@ -692,22 +734,29 @@
       localStorage.setItem(storageKey, String(nextIndex));
       return waRotatorTargets[selectedIndex];
     }
+
     function openRotatorWhatsApp(ctaSource) {
       const selected = getNextRotatorTarget();
-      const rawMessage = `Halo Admin ${selected.adminName}, saya minat dan mau konsultasi terkait program Jerman dilembaga ini yang cocok saya apa ya? minta infonya`;
+      const sourceInfo = getLeadSource();
+
+      const rawMessage = `Halo Admin ${selected.adminName}, saya minat dan mau konsultasi terkait program Jerman dilembaga ini yang cocok saya apa ya? minta infonya [Ref: ${sourceInfo.code}]`;
       const message = encodeURIComponent(rawMessage);
       const url = `https://wa.me/${selected.phone}?text=${message}`;
       const eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).substring(2, 8);
+
       if (typeof fbq === 'function') {
         fbq('track', 'Lead', {
           content_name: `${ctaSource || 'Final Rotator CTA'} - ${selected.adminName}`,
-          content_category: 'WhatsApp Rotator'
+          content_category: 'WhatsApp Rotator',
+          lead_source: sourceInfo.label
         }, { eventID: eventId });
         fbq('track', 'Contact', {
           content_name: `${ctaSource || 'Final Rotator CTA'} - ${selected.adminName}`,
-          content_category: 'WhatsApp Rotator'
+          content_category: 'WhatsApp Rotator',
+          lead_source: sourceInfo.label
         }, { eventID: eventId });
       }
+
       setTimeout(() => {
         window.open(url, '_blank', 'noopener,noreferrer');
       }, 250);
