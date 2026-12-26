@@ -49,6 +49,15 @@
       src="https://www.facebook.com/tr?id=2474200866313167&ev=PageView&noscript=1" />
   </noscript>
   <!-- End Meta Pixel Code -->
+  <!-- TikTok Pixel Code -->
+  <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e};ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.load('DCNSAK3C77U8UQDTCGNG');
+      ttq.page();
+    }(window, document, 'ttq');
+  </script>
+  <!-- End TikTok Pixel Code -->
   <style>
     details > summary {
       list-style: none;
@@ -663,29 +672,24 @@
     </svg>
     <span class="hidden sm:inline">Konsultasi Gratis</span>
   </button>
-  <!-- Scripts: Smooth Scroll + Source Detection (Meta/TikTok/Google/Organik) + Link Rotator + Meta Pixel -->
+  <!-- Scripts: Smooth Scroll + Source Detection (Meta/TikTok/Google/Organik) + Link Rotator + Meta & TikTok Pixels -->
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
-
     // 3 nomor WhatsApp rotator (bergiliran urut)
     const waRotatorTargets = [
       { phone: '6281249788664', adminName: 'Frau Qoir' },
       { phone: '6285113700855', adminName: 'Her Bagus' },
       { phone: '6285943010763', adminName: 'Her Hamdan' }
     ];
-
     // Deteksi otomatis sumber iklan: Meta Ads, TikTok Ads, Google Ads, atau Organik
     function getLeadSource() {
       const storageKey = 'ds_lead_source';
       const params = new URLSearchParams(window.location.search);
       const rawSrc = (params.get('src') || params.get('utm_source') || '').toLowerCase().trim();
-
       const hasFbclid = params.has('fbclid');
       const hasTtclid = params.has('ttclid');
       const hasGclid = params.has('gclid');
-
       let detected = null;
-
       if (['meta', 'fb', 'facebook', 'ig', 'instagram'].includes(rawSrc) || hasFbclid) {
         detected = { label: 'Meta Ads', code: 'META' };
       } else if (['tiktok', 'tt', 'tiktokads'].includes(rawSrc) || hasTtclid) {
@@ -695,23 +699,18 @@
       } else if (rawSrc) {
         detected = { label: rawSrc.toUpperCase(), code: rawSrc.toUpperCase() };
       }
-
       if (detected) {
         sessionStorage.setItem(storageKey, JSON.stringify(detected));
         return detected;
       }
-
       try {
         const saved = JSON.parse(sessionStorage.getItem(storageKey));
         if (saved && saved.code) return saved;
       } catch (e) {}
-
       return { label: 'Organik / WA', code: 'ORG' };
     }
-
     // Inisialisasi sumber begitu halaman dibuka
     const currentSource = getLeadSource();
-
     function scrollToFinalCta(sourceLabel) {
       const targetEl = document.getElementById('cta-terakhir');
       if (targetEl) {
@@ -723,8 +722,13 @@
           lead_source: currentSource.label
         });
       }
+      if (typeof ttq === 'object' && ttq && typeof ttq.track === 'function') {
+        ttq.track('ScrollToFinalCTA', {
+          content_name: sourceLabel || 'Section CTA',
+          lead_source: currentSource.label
+        });
+      }
     }
-
     function getNextRotatorTarget() {
       const storageKey = 'ds_wa_rotator_index';
       const rawIndex = parseInt(localStorage.getItem(storageKey) || '0', 10);
@@ -734,16 +738,13 @@
       localStorage.setItem(storageKey, String(nextIndex));
       return waRotatorTargets[selectedIndex];
     }
-
     function openRotatorWhatsApp(ctaSource) {
       const selected = getNextRotatorTarget();
       const sourceInfo = getLeadSource();
-
       const rawMessage = `Halo Admin ${selected.adminName}, saya minat dan mau konsultasi terkait program Jerman dilembaga ini yang cocok saya apa ya? minta infonya [Ref: ${sourceInfo.code}]`;
       const message = encodeURIComponent(rawMessage);
       const url = `https://wa.me/${selected.phone}?text=${message}`;
       const eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).substring(2, 8);
-
       if (typeof fbq === 'function') {
         fbq('track', 'Lead', {
           content_name: `${ctaSource || 'Final Rotator CTA'} - ${selected.adminName}`,
@@ -756,7 +757,13 @@
           lead_source: sourceInfo.label
         }, { eventID: eventId });
       }
-
+      if (typeof ttq === 'object' && ttq && typeof ttq.track === 'function') {
+        ttq.track('Lead', {
+          content_name: `${ctaSource || 'Final Rotator CTA'} - ${selected.adminName}`,
+          content_category: 'WhatsApp Rotator',
+          lead_source: sourceInfo.label
+        }, { event_id: eventId });
+      }
       setTimeout(() => {
         window.open(url, '_blank', 'noopener,noreferrer');
       }, 250);
