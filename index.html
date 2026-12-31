@@ -754,7 +754,7 @@
       const sourceInfo = getLeadSource();
       const rawMessage = `Halo Admin ${selected.adminName}, saya minat dan mau konsultasi terkait program Jerman dilembaga ini yang cocok saya apa ya? minta infonya [Ref: ${sourceInfo.code}]`;
       const message = encodeURIComponent(rawMessage);
-      const url = `https://wa.me/selected.phone?text={message}`;
+      const url = `https://wa.me/${selected.phone}?text=${message}`;
       const eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).substring(2, 8);
       if (typeof fbq === 'function') {
         fbq('track', 'Lead', {
